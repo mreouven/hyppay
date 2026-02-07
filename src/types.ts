@@ -188,6 +188,12 @@ export interface PayPageParams extends ClientData, InvoiceParams {
   Amount?: number;
   /** Internal field for the website owner (returned to success page, not saved in Hypay) */
   Order?: string;
+  /** Free text field returned in the response (not saved in Hypay servers) */
+  Fild1?: string;
+  /** Free text field returned in the response (not saved in Hypay servers) */
+  Fild2?: string;
+  /** Free text field returned in the response (not saved in Hypay servers) */
+  Fild3?: string;
   /** Max number of payments selectable by the customer */
   Tash?: number;
   /** Payment type: regular (1) or credit (6) */
